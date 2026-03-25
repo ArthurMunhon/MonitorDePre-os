@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PriceMonitor.Api/PriceMonitor.Api.csproj" />
+    <Project Path="src/PriceMonitor.Application/PriceMonitor.Application.csproj" />
+    <Project Path="src/PriceMonitor.Infrastructure/PriceMonitor.Infrastructure.csproj" />
+    <Project Path="src/PriceMonitor.Workers/PriceMonitor.Workers.csproj" />
+  </Folder>
+</Solution>
