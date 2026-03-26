@@ -1,3 +1,9 @@
+C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Workers\obj\Debug\net9.0\PriceMonitor.Workers.csproj.AssemblyReference.cache
+C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Workers\obj\Debug\net9.0\PriceMonitor.Workers.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Workers\obj\Debug\net9.0\PriceMonitor.Workers.AssemblyInfoInputs.cache
+C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Workers\obj\Debug\net9.0\PriceMonitor.Workers.AssemblyInfo.cs
+C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Workers\obj\Debug\net9.0\PriceMonitor.Workers.csproj.CoreCompileInputs.cache
+C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Workers\obj\Debug\net9.0\PriceMonitor.Workers.sourcelink.json
 C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Workers\bin\Debug\net9.0\appsettings.Development.json
 C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Workers\bin\Debug\net9.0\appsettings.json
 C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Workers\bin\Debug\net9.0\PriceMonitor.Workers.exe
@@ -37,9 +43,12 @@ C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Workers\bin\Deb
 C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Workers\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
 C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Workers\bin\Debug\net9.0\Microsoft.Extensions.Options.ConfigurationExtensions.dll
 C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Workers\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Workers\bin\Debug\net9.0\Pipelines.Sockets.Unofficial.dll
 C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Workers\bin\Debug\net9.0\RabbitMQ.Client.dll
+C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Workers\bin\Debug\net9.0\StackExchange.Redis.dll
 C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Workers\bin\Debug\net9.0\System.Diagnostics.DiagnosticSource.dll
 C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Workers\bin\Debug\net9.0\System.Diagnostics.EventLog.dll
+C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Workers\bin\Debug\net9.0\System.IO.Hashing.dll
 C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Workers\bin\Debug\net9.0\System.IO.Pipelines.dll
 C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Workers\bin\Debug\net9.0\System.Text.Encodings.Web.dll
 C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Workers\bin\Debug\net9.0\System.Text.Json.dll
@@ -52,11 +61,6 @@ C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Workers\bin\Deb
 C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Workers\bin\Debug\net9.0\PriceMonitor.Infrastructure.dll
 C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Workers\bin\Debug\net9.0\PriceMonitor.Application.pdb
 C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Workers\bin\Debug\net9.0\PriceMonitor.Infrastructure.pdb
-C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Workers\obj\Debug\net9.0\PriceMonitor.Workers.csproj.AssemblyReference.cache
-C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Workers\obj\Debug\net9.0\PriceMonitor.Workers.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Workers\obj\Debug\net9.0\PriceMonitor.Workers.AssemblyInfoInputs.cache
-C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Workers\obj\Debug\net9.0\PriceMonitor.Workers.AssemblyInfo.cs
-C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Workers\obj\Debug\net9.0\PriceMonitor.Workers.csproj.CoreCompileInputs.cache
 C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Workers\obj\Debug\net9.0\PriceMon.BC5D29D3.Up2Date
 C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Workers\obj\Debug\net9.0\PriceMonitor.Workers.dll
 C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Workers\obj\Debug\net9.0\refint\PriceMonitor.Workers.dll

@@ -1,0 +1,13 @@
+C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Infrastructure\bin\Debug\net8.0\PriceMonitor.Infrastructure.deps.json
+C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Infrastructure\bin\Debug\net8.0\PriceMonitor.Infrastructure.dll
+C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Infrastructure\bin\Debug\net8.0\PriceMonitor.Infrastructure.pdb
+C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Infrastructure\obj\Debug\net8.0\PriceMonitor.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Infrastructure\obj\Debug\net8.0\PriceMonitor.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Infrastructure\obj\Debug\net8.0\PriceMonitor.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Infrastructure\obj\Debug\net8.0\PriceMonitor.Infrastructure.AssemblyInfo.cs
+C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Infrastructure\obj\Debug\net8.0\PriceMonitor.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Infrastructure\obj\Debug\net8.0\PriceMonitor.Infrastructure.sourcelink.json
+C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Infrastructure\obj\Debug\net8.0\PriceMonitor.Infrastructure.dll
+C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Infrastructure\obj\Debug\net8.0\refint\PriceMonitor.Infrastructure.dll
+C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Infrastructure\obj\Debug\net8.0\PriceMonitor.Infrastructure.pdb
+C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Infrastructure\obj\Debug\net8.0\ref\PriceMonitor.Infrastructure.dll

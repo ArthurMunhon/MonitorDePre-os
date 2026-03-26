@@ -9,7 +9,7 @@
       "PriceMonitor.Workers/1.0.0": {
         "dependencies": {
           "MassTransit": "9.0.1",
-          "MassTransit.RabbitMQ": "9.0.0",
+          "MassTransit.RabbitMQ": "9.0.1",
           "Microsoft.Extensions.Hosting": "10.0.5",
           "PriceMonitor.Application": "1.0.0"
         },
@@ -41,15 +41,15 @@
           }
         }
       },
-      "MassTransit.RabbitMQ/9.0.0": {
+      "MassTransit.RabbitMQ/9.0.1": {
         "dependencies": {
           "MassTransit": "9.0.1",
           "RabbitMQ.Client": "7.2.0"
         },
         "runtime": {
           "lib/net9.0/MassTransit.RabbitMqTransport.dll": {
-            "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.0.0"
+            "assemblyVersion": "9.0.1.0",
+            "fileVersion": "9.0.1.0"
           }
         }
       },
@@ -440,6 +440,17 @@
           }
         }
       },
+      "Pipelines.Sockets.Unofficial/2.2.8": {
+        "dependencies": {
+          "System.IO.Pipelines": "10.0.5"
+        },
+        "runtime": {
+          "lib/net5.0/Pipelines.Sockets.Unofficial.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "2.2.8.1080"
+          }
+        }
+      },
       "RabbitMQ.Client/7.2.0": {
         "dependencies": {
           "System.IO.Pipelines": "10.0.5",
@@ -449,6 +460,19 @@
           "lib/net8.0/RabbitMQ.Client.dll": {
             "assemblyVersion": "7.0.0.0",
             "fileVersion": "7.2.0.0"
+          }
+        }
+      },
+      "StackExchange.Redis/2.12.8": {
+        "dependencies": {
+          "Microsoft.Extensions.Logging.Abstractions": "10.0.5",
+          "Pipelines.Sockets.Unofficial": "2.2.8",
+          "System.IO.Hashing": "10.0.2"
+        },
+        "runtime": {
+          "lib/net8.0/StackExchange.Redis.dll": {
+            "assemblyVersion": "2.0.0.0",
+            "fileVersion": "2.12.8.35577"
           }
         }
       },
@@ -479,6 +503,14 @@
             "assetType": "runtime",
             "assemblyVersion": "10.0.0.0",
             "fileVersion": "10.0.526.15411"
+          }
+        }
+      },
+      "System.IO.Hashing/10.0.2": {
+        "runtime": {
+          "lib/net9.0/System.IO.Hashing.dll": {
+            "assemblyVersion": "10.0.0.2",
+            "fileVersion": "10.0.225.61305"
           }
         }
       },
@@ -545,6 +577,9 @@
         }
       },
       "PriceMonitor.Infrastructure/1.0.0": {
+        "dependencies": {
+          "StackExchange.Redis": "2.12.8"
+        },
         "runtime": {
           "PriceMonitor.Infrastructure.dll": {
             "assemblyVersion": "1.0.0.0",
@@ -574,12 +609,12 @@
       "path": "masstransit.abstractions/9.0.1",
       "hashPath": "masstransit.abstractions.9.0.1.nupkg.sha512"
     },
-    "MassTransit.RabbitMQ/9.0.0": {
+    "MassTransit.RabbitMQ/9.0.1": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-nZMtHjMq8oVCO6d/sIky9mxHvPFvW+dH+7AL2YOVM28JncjHN1+gee1cjChxOZk//8QDgHGy19uOM8QDIOt1ww==",
-      "path": "masstransit.rabbitmq/9.0.0",
-      "hashPath": "masstransit.rabbitmq.9.0.0.nupkg.sha512"
+      "sha512": "sha512-/ZfrA97Y9vlTkaRAekJrPm/bLj20RJbZLvxrphCHg1aVKWK4v9RiMj2g4TFFYHybaOQk+L5kNxAS8bZ3WQg1Iw==",
+      "path": "masstransit.rabbitmq/9.0.1",
+      "hashPath": "masstransit.rabbitmq.9.0.1.nupkg.sha512"
     },
     "Microsoft.Extensions.Configuration/10.0.5": {
       "type": "package",
@@ -784,12 +819,26 @@
       "path": "microsoft.extensions.primitives/10.0.5",
       "hashPath": "microsoft.extensions.primitives.10.0.5.nupkg.sha512"
     },
+    "Pipelines.Sockets.Unofficial/2.2.8": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-zG2FApP5zxSx6OcdJQLbZDk2AVlN2BNQD6MorwIfV6gVj0RRxWPEp2LXAxqDGZqeNV1Zp0BNPcNaey/GXmTdvQ==",
+      "path": "pipelines.sockets.unofficial/2.2.8",
+      "hashPath": "pipelines.sockets.unofficial.2.2.8.nupkg.sha512"
+    },
     "RabbitMQ.Client/7.2.0": {
       "type": "package",
       "serviceable": true,
       "sha512": "sha512-PPQ7cF7lwbhqC4up6en1bTUZlz06YqQwJecOJzsguTtyhNA7oL5uNDZIx/h6ZfcyPZV4V3DYKSCxfm4RUFLcbA==",
       "path": "rabbitmq.client/7.2.0",
       "hashPath": "rabbitmq.client.7.2.0.nupkg.sha512"
+    },
+    "StackExchange.Redis/2.12.8": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-I2x/MZ+I0YR2KYYOtlIaEq0Thd+Uhioao6BIaEs+U1MeGkbJF+peLtoZucJwHmfrFxMDXAzWOZrLnOQqPgyGvA==",
+      "path": "stackexchange.redis/2.12.8",
+      "hashPath": "stackexchange.redis.2.12.8.nupkg.sha512"
     },
     "System.Diagnostics.DiagnosticSource/10.0.5": {
       "type": "package",
@@ -804,6 +853,13 @@
       "sha512": "sha512-wugvy+pBVzjQEnRs9wMTWwoaeNFX3hsaHeVHFDIvJSWXp7wfmNWu3mxAwBIE6pyW+g6+rHa1Of5fTzb0QVqUTA==",
       "path": "system.diagnostics.eventlog/10.0.5",
       "hashPath": "system.diagnostics.eventlog.10.0.5.nupkg.sha512"
+    },
+    "System.IO.Hashing/10.0.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-AKJknIFi9O3+rGExxTry188JPvUoZAPcCtS2qdqyFhIzsxQ1Ap94BeGDG0VzVEHakhmRxmJtVih6TsHoghIt/g==",
+      "path": "system.io.hashing/10.0.2",
+      "hashPath": "system.io.hashing.10.0.2.nupkg.sha512"
     },
     "System.IO.Pipelines/10.0.5": {
       "type": "package",

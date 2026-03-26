@@ -1,8 +1,9 @@
-using PriceMonitor.Workers;
+
 using StackExchange.Redis;
 
 using MassTransit;
 using PriceMonitor.Application;
+using System.Xml.Serialization;
 
 var builder = Host.CreateApplicationBuilder(args);
 
@@ -13,6 +14,12 @@ builder.Services.AddMassTransit(x =>
     x.UsingRabbitMq((context, cfg) =>
     {
 
+        cfg.Host("localhost", "/", h =>
+        {
+            h.Username("guest");
+            h.Password("guest");
+        });
+
         cfg.ReceiveEndpoint("price-update-queue", e =>
         {
             e.ConfigureConsumer<PriceUpdateConsumer>(context);
@@ -22,9 +29,9 @@ builder.Services.AddMassTransit(x =>
 
 builder.Services.AddMassTransitHostedService();
 
-builder.Services.AddHostedService<Worker>();
+builder.Services.AddHostedService<PricePublisherWorker>();
 builder.Services.AddScoped<IPriceService, PriceService>();
-builder.Services.AddScoped<IRedisCacheService, RedisCacheService>();
+builder.Services.AddScoped<IRedisCacheService, FakeCacheService>();
 
 var host = builder.Build();
 host.Run();

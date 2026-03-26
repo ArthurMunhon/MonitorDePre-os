@@ -16,6 +16,7 @@ C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Api\obj\Debug\n
 C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Api\obj\Debug\net10.0\PriceMonitor.Api.csproj.CoreCompileInputs.cache
 C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Api\obj\Debug\net10.0\PriceMonitor.Api.MvcApplicationPartsAssemblyInfo.cs
 C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Api\obj\Debug\net10.0\PriceMonitor.Api.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Api\obj\Debug\net10.0\PriceMonitor.Api.sourcelink.json
 C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Api\obj\Debug\net10.0\rjimswa.dswa.cache.json
 C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Api\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
 C:\Users\arthur.munhon\Desktop\MonitorDePreços\src\PriceMonitor.Api\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
