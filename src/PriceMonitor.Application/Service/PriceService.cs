@@ -16,7 +16,7 @@ public class PriceService : IPriceService
 
     public async Task ProcessPriceUpdate(PriceUpdate message)
     {
-        ValidatePrice(message);
+        await ValidatePrice(message);
 
         var cachedPrice = await GetCachePrice(message);
 

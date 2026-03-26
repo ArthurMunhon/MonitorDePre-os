@@ -27,7 +27,6 @@ builder.Services.AddMassTransit(x =>
     });
 });
 
-builder.Services.AddMassTransitHostedService();
 
 builder.Services.AddHostedService<PricePublisherWorker>();
 builder.Services.AddScoped<IPriceService, PriceService>();
